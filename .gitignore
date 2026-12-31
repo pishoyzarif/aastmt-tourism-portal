@@ -1,0 +1,45 @@
+# Visual Studio & .NET
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.bak
+*.cache
+*.log
+*.tmp
+
+# Build & Compiler Outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+PrecompiledWeb/
+Tourism/Bin/
+*.dll
+*.exe
+*.pdb
+*.refresh
+
+# NuGet Packages (restored via packages.config)
+packages/
+*.nupkg
+
+# Local SQL Server Database Files (use TourismDB.sql to initialize)
+*.mdf
+*.ldf
+
+# Environment & Secrets
+.env
+.env.*
+*.env
+*.pfx
+*.snk
+
+# Node / Frontend (if any)
+node_modules/
+
+# OS & Editor Files
+Thumbs.db
+Desktop.ini
+.DS_Store

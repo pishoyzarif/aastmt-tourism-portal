@@ -1,0 +1,38 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="Tourism.MasterPage" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <title>AASTMT Tourism Club</title>
+    <link href="StyleSheet.css?v=3" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body class="bg">
+    <form id="form1" runat="server">
+        <header>
+            <h1>AASTMT Tourism & Travel Portal</h1>
+            <nav>
+                <ul>
+                    <li><a href="Default.aspx">Home</a></li>
+                    <li><a href="destinations.aspx">Destinations</a></li>
+                    <li><a href="hotels.aspx">Hotels</a></li>
+                    <li><a href="tips.aspx">Travel Tips</a></li>
+                    <li><a href="Contact.aspx">Trip Registration</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="container">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <footer class="footer">
+            &copy; 2026 AASTMT Student Tourism Portal. All Rights Reserved. <br>
+            Programmed by Pishoy Zarif - 261002933
+        </footer>
+    </form>
+</body>
+</html>
